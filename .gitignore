@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+/frontend/node_modules/
+/backend/node_modules/
+
+# Production builds
+/frontend/dist/
+/frontend/out/
+
+# Environment files (exclude local secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/backend/.env
+
+# SQLite local databases
+/backend/campus_navigator.db
+/backend/campus_navigator.db-journal
+
+# C++ Build Artifacts and Executables
+/algorithms-cpp/campus_navigator
+/algorithms-cpp/campus_navigator.exe
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
